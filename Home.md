@@ -69,7 +69,7 @@
 > 항시 사용하던 centos7을 두고 ubuntu20으로 운영됩니다<br>
 
 ### Github
-> 일정배포, 역할분배, 공통레포지토리 설정등을 위하여 깃허브를 사용하였습니다<br>
+> 일정배포, 역할분배, 공통레포지토리 설정, 브랜치관리등을 위하여 깃허브를 사용하였습니다<br>
 
 ### ETC.
 > [쉘스크립트](https://github.com/TEAM-ACO/aco-back/blob/main/aco-builder.sh)를 이용하여 간단한 확인/빌드/실행을 구현하였습니다<br>
