@@ -18,7 +18,7 @@
 |spring.jpa.hibernate.ddl-auto|update | JPA 하이버네이트의 설정입니다 상황에 맞게 조절해주세요 |
 |spring.jpa.properties.hibernate.format_sql|true | JPA 하이버네이트의 설정입니다 상황에 맞게 조절해주세요 |
 |spring.jpa.show-sql|true | JPA 하이버네이트의 설정입니다. 상황에 맞게 조절해주세요 |
-|spring.jpa.properties.hibernate.default_batch_fetch_size|300|batch size값입니다 유연하게 조정해주세요|
+|spring.jpa.properties.hibernate<br>.default_batch_fetch_size|300|batch size값입니다 유연하게 조정해주세요|
 |spring.mail.host| smtp.gmail.com | 구글 smtp서버 주소입니다|
 |spring.mail.port| 587 | 구글 smtp서버 포트입니다|
 |spring.mail.username| 구글 이메일 | smtp설정이 끝난 이메일 주소를 설정해주세요|
