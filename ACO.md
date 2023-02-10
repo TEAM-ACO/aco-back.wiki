@@ -4,7 +4,7 @@
 > - 들어갈 속성은 이하의 표와 같습니다
 
 |속성명|속성값|설명|
-|-|-|-|
+|-|-|--|
 |server.port|15251|백엔드 포트입니다. 프론트서버에 맞게 수정해주세요|
 |server.servlet.context-path|/api|하부주소입니다, 이 역시 프론트 상황에 맞게 조정해주세요|
 |spring.servlet.multipart.maxFileSize|100MB|multipart의 최대 파일크기입니다|
