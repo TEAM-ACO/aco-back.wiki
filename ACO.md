@@ -35,9 +35,9 @@
 |spring.security.oauth2.client.registration.google.client-id|클라이언트키|구글 oauth2 클라이언트키|
 |spring.security.oauth2.client.registration.google.client-secret|시크릿키|구글 oauth2 시크릿키|
 |spring.security.oauth2.client.registration.google.scope|profile,email|가져올속성값|
-|spring.security.oauth2.client.registration.kakao.client-name|KAKAO|kakao auth벤더값|
-|spring.security.oauth2.client.registration.kakao.client-id|kakao api클라이언트값|카카오 oauth2값|
-|spring.security.oauth2.client.registration.kakao.client-secret|kakao api 비밀값|카카오 oauth2값|
+|spring.security.oauth2.client.registration.kakao.client-name|KAKAO|kakao auth벤더이름 값|
+|spring.security.oauth2.client.registration.kakao.client-id|kakao api클라이언트값|카카오 oauth2의 클라이언트 값|
+|spring.security.oauth2.client.registration.kakao.client-secret|kakao api 비밀값|카카오 oauth2 비밀 값|
 |spring.security.oauth2.client.registration.kakao.redirect-uri|리다이렉션 url|카카오 oauth2값|
 |spring.security.oauth2.client.registration.kakao.scope|account_email,profile_nickname,profile_image|카카오 oauth2값|
 |spring.security.oauth2.client.registration.kakao.authorization-grant-type|authorization_code|카카오 oauth2값|
