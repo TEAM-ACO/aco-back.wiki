@@ -8,7 +8,7 @@
 |server.port|15251|백엔드 포트입니다. 프론트서버에 맞게 수정해주세요|
 |server.servlet.context-path|/api|하부주소입니다, 이 역시 프론트 상황에 맞게 조정해주세요|
 |spring.servlet.multipart.maxFileSize|100MB|multipart의 최대 파일크기입니다|
-|spring.servlet.multipart.maxRequestSize|multipart요청의 최대 파일크기입니다|
+|spring.servlet.multipart.maxRequestSize|100MB|multipart요청의 최대 파일크기입니다|
 |spring.datasource.url|jdbc:mysql://mysql주소:포트/aco|mysql 설정입니다
 |spring.datasource.username|mysql유저이름|mysql 설정입니다
 |spring.datasource.password|mysql유저비밀번호|mysql 설정입니다
@@ -23,29 +23,29 @@
 |spring.mail.port| 587 | 구글 smtp서버 포트입니다|
 |spring.mail.username| 구글 이메일 | smtp설정이 끝난 이메일 주소를 설정해주세요|
 |spring.mail.password| 앱인증비밀번호 | smtp설정이 끝난 메일주소에 2차인증을 끝낸 뒤 앱 비밀번호를 설정해주세요|
-|spring.mail.properties.mail.smtp.auth|true | 구글 smtp서버 설정입니다|
-|spring.mail.properties.mail.smtp.starttls.enable|true |구글 smtp서버 설정입니다|
-|spring.data.redis.repositories.enabled|false|redis설정값입니다|
-|spring.data.redis.lettuce.pool.max-active|-1|redis pool관리값입니다|
-|spring.data.redis.lettuce.pool.max-idle|-1|redis pool관리값입니다|
-|spring.data.redis.lettuce.pool.min-idle|2|redis pool관리값입니다|
+|spring.mail.properties<br>.mail.smtp.auth|true | 구글 smtp서버 설정입니다|
+|spring.mail.properties<br>.mail.smtp.starttls.enable|true |구글 smtp서버 설정입니다|
+|spring.data.redis<br>.repositories.enabled|false|redis설정값입니다|
+|spring.data.redis<br>.lettuce.pool.max-active|-1|redis pool관리값입니다|
+|spring.data.redis<br>.lettuce.pool.max-idle|-1|redis pool관리값입니다|
+|spring.data.redis<br>.lettuce.pool.min-idle|2|redis pool관리값입니다|
 |dev.aco.secretkey|sha256기준의 길이의 임의의 문자열|json토큰암호화값입니다|
 |dev.aco.redishost|레디스 주소|레디스 설정값입니다|
 |dev.aco.redisport|레디스 포트|레디스 설정값입니다|
-|spring.security.oauth2.client.registration.google.client-id|클라이언트키|구글 oauth2 클라이언트키|
-|spring.security.oauth2.client.registration.google.client-secret|시크릿키|구글 oauth2 시크릿키|
-|spring.security.oauth2.client.registration.google.scope|profile,email|가져올속성값|
-|spring.security.oauth2.client.registration.kakao.client-name|KAKAO|kakao auth벤더이름 값|
-|spring.security.oauth2.client.registration.kakao.client-id|kakao api클라이언트값|카카오 oauth2의 클라이언트 값|
-|spring.security.oauth2.client.registration.kakao.client-secret|kakao api 비밀값|카카오 oauth2 비밀 값|
-|spring.security.oauth2.client.registration.kakao.redirect-uri|리다이렉션 url|카카오 oauth2값|
-|spring.security.oauth2.client.registration.kakao.scope|account_email,profile_nickname,profile_image|카카오 oauth2값|
-|spring.security.oauth2.client.registration.kakao.authorization-grant-type|authorization_code|카카오 oauth2값|
-|spring.security.oauth2.client.registration.kakao.client-authentication-method|POST|카카오 oauth2값|
-|spring.security.oauth2.client.provider.kakao.authorization-uri|https://kauth.kakao.com/oauth/authorize|카카오 oauth2값|
-|spring.security.oauth2.client.provider.kakao.token-uri|https://kauth.kakao.com/oauth/token|카카오 oauth2값|
-|spring.security.oauth2.client.provider.kakao.user-info-uri|https://kapi.kakao.com/v2/user/me|카카오 oauth2값|
-|spring.security.oauth2.client.provider.kakao.user-name-attribute|id|카카오 oauth2값|
+|spring.security.oauth2.client.registration<br>.google.client-id|클라이언트키|구글 oauth2 클라이언트키|
+|spring.security.oauth2.client.registration<br>.google.client-secret|시크릿키|구글 oauth2 시크릿키|
+|spring.security.oauth2.client.registration<br>.google.scope|profile,email|가져올속성값|
+|spring.security.oauth2.client.registration<br>.kakao.client-name|KAKAO|kakao auth벤더이름 값|
+|spring.security.oauth2.client.registration<br>.kakao.client-id|kakao api클라이언트값|카카오 oauth2의 클라이언트 값|
+|spring.security.oauth2.client.registration<br>.kakao.client-secret|kakao api 비밀값|카카오 oauth2 비밀 값|
+|spring.security.oauth2.client.registration<br>.kakao.redirect-uri|리다이렉션 url|카카오 oauth2값|
+|spring.security.oauth2.client.registration<br>.kakao.scope|account_email,profile_nickname,profile_image|카카오 oauth2값|
+|spring.security.oauth2.client.registration<br>.kakao.authorization-grant-type|authorization_code|카카오 oauth2값|
+|spring.security.oauth2.client.registration<br>.kakao.client-authentication-method|POST|카카오 oauth2값|
+|spring.security.oauth2.client.provider<br>.kakao.authorization-uri|https://kauth.kakao.com/oauth/authorize|카카오 oauth2값|
+|spring.security.oauth2.client.provider<br>.kakao.token-uri|https://kauth.kakao.com/oauth/token|카카오 oauth2값|
+|spring.security.oauth2.client.provider<br>.kakao.user-info-uri|https://kapi.kakao.com/v2/user/me|카카오 oauth2값|
+|spring.security.oauth2.client.provider<br>.kakao.user-name-attribute|id|카카오 oauth2값|
 |dev.aco.filepath|/Users/hyunseokbyun/Documents/acoimage/|이미지 저장 경로 (사전에 만들어주세요)|
 
 ##
